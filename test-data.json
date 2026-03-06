@@ -1,0 +1,45 @@
+{
+    "credentials": {
+        "username": "admin",
+        "password": "password123"
+    },
+
+    "test1": {
+        "section": "Web Application",
+        "column": "To Do",
+        "item": "Implement user authentication",
+        "tag1": "Feature",
+        "tag2": "High Priority"
+    },
+    "test2": {
+        "section": "Web Application",
+        "column": "To Do",
+        "item": "Fix navigation bug",
+        "tag1": "Bug"
+    },
+    "test3": {
+        "section": "Web Application",
+        "column": "In Progress",
+        "item": "Design system updates",
+        "tag1": "Design"
+    },
+    "test4": {
+        "section": "Mobile Application",
+        "column": "To Do",
+        "item": "Push notification system",
+        "tag1": "Feature"
+    },
+    "test5": {
+        "section": "Mobile Application",
+        "column": "In Progress",
+        "item": "Offline mode",
+        "tag1": "Feature",
+        "tag2": "High Priority"
+    },
+    "test6": {
+        "section": "Mobile Application",
+        "column": "Done",
+        "item": "App icon design",
+        "tag1": "Design"
+    }
+}
